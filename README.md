@@ -1,97 +1,128 @@
-# 📚 StudyBot
+# 🤖 StudyBot – AI Powered Study Assistant
 
-StudyBot is a simple **study-related chatbot** that helps users ask academic questions and receive responses.
-The bot stores and manages data using **MongoDB** and was built as part of a **free bootcamp project** to practice backend development and database integration.
+StudyBot is a **Generative AI chatbot** designed to answer study-related questions and maintain conversation history for users.
+It leverages modern AI frameworks and cloud databases to provide contextual responses and store chat interactions.
 
----
-
-## 🚀 Features
-
-* 🤖 Study-related chatbot
-* 📚 Helps answer academic questions
-* 🗄️ Data stored using MongoDB
-* ⚡ Lightweight backend implementation
-* 🧪 Built as a learning project during a bootcamp
+This project was built during a **Generative AI Chatbot Bootcamp organized by DevTown in collaboration with Microsoft Student Chapter and GDG VIT-AP.**
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 Features
 
-* **Backend:** Node.js
-* **Framework:** Express.js
-* **Database:** MongoDB
-* **Version Control:** Git & GitHub
+• AI-powered chatbot for study-related queries
+• Context-aware responses using conversation history
+• Persistent chat storage using MongoDB
+• REST API built with FastAPI
+• Scalable backend architecture
 
 ---
 
-## 📂 Project Structure
+# 🛠 Tech Stack
 
-```
+**Backend**
+
+* Python
+* FastAPI
+
+**AI Framework**
+
+* LangChain
+
+**Database**
+
+* MongoDB Atlas
+
+**Tools**
+
+* Uvicorn
+* Git & GitHub
+
+---
+
+# 📂 Project Structure
+
 StudyBot
 │
-├── index.js / server.js     # Main backend server
-├── models/                  # MongoDB models (if used)
-├── routes/                  # API routes (if used)
-├── package.json             # Project dependencies
+├── app.py               # FastAPI server
+├── database.py          # MongoDB connection
+├── models.py            # Request/response models
+├── requirements.txt     # Project dependencies
 └── README.md
-```
 
 ---
 
-## ⚙️ Installation & Setup
+# ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the repository
 
-```
-git clone https://github.com/IdleAgent/StudyBot.git
-```
+git clone https://github.com/IdleAgent/StudyBot
 
-### 2️⃣ Go to the project directory
+### 2️⃣ Navigate to project
 
-```
 cd StudyBot
-```
 
-### 3️⃣ Install dependencies
+### 3️⃣ Create virtual environment
 
-```
-npm install
-```
+python -m venv venv
 
-### 4️⃣ Start the server
+### 4️⃣ Activate environment
 
-```
-node index.js
-```
+Windows
 
-or
+venv\Scripts\activate
 
-```
-node server.js
-```
+### 5️⃣ Install dependencies
 
----
+pip install -r requirements.txt
 
-## 🎯 Purpose of the Project
+### 6️⃣ Run the server
 
-This project was built to practice:
-
-* Backend development using **Node.js**
-* Creating APIs with **Express.js**
-* Working with **MongoDB databases**
-* Managing projects with **Git & GitHub**
+uvicorn app:app --reload
 
 ---
 
-## 👨‍💻 Author
+# 📡 API Endpoint
 
-**Preet Deshbhratar**
+POST /StudyBot
 
-* GitHub: https://github.com/IdleAgent
-* LinkedIn: (Add your LinkedIn profile link)
+Example Request
+
+{
+"user_id": "123",
+"message": "Explain Operating System"
+}
+
+Example Response
+
+{
+"response": "An operating system is system software that manages computer hardware and software resources."
+}
 
 ---
 
-## 📄 License
+# 🎯 Learning Outcomes
 
-This project is open-source and available under the **MIT License**.
+This project helped me learn:
+
+• Building AI applications using LangChain
+• Developing REST APIs using FastAPI
+• Managing cloud databases with MongoDB Atlas
+• Structuring scalable backend projects
+
+---
+
+# 👨‍💻 Author
+
+Preet Deshbhratar
+
+GitHub
+https://github.com/IdleAgent
+
+LinkedIn
+(Add your LinkedIn profile link)
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
